@@ -826,3 +826,118 @@ body.dark-mode .section-description {
     fill: none;
     stroke: currentColor;
 }
+
+
+/* ---------- Project Technology Tags ---------- */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0 20px;
+}
+
+.project-tag {
+    background-color: #e3ebf4;
+    color: #234a75;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Dark Mode Technology Tags */
+
+body.dark-mode .project-tag {
+    background-color: #405064;
+    color: #a9cfff;
+}
+
+/* ---------- Interactive Project Details ---------- */
+
+.details-toggle {
+    width: 100%;
+    padding: 12px 18px;
+    margin-top: 15px;
+    background-color: #315f8c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.details-toggle:hover {
+    background-color: #234a75;
+}
+
+.details-toggle:focus-visible {
+    outline: 2px solid #315f8c;
+    outline-offset: 3px;
+}
+
+.project-details {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f4f7fa;
+    border: 1px solid #d9e0e7;
+    border-radius: 8px;
+}
+
+.project-details h4 {
+    color: #234a75;
+    margin: 15px 0 8px;
+}
+
+.project-details h4:first-child {
+    margin-top: 0;
+}
+
+.project-details p,
+.project-details li {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.project-details ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.project-details[hidden] {
+    display: none;
+}
+
+/* Prevent other cards from stretching when details open */
+
+#projects .projects-container {
+    align-items: start;
+}
+
+/* ---------- Project Details Dark Mode ---------- */
+
+body.dark-mode .project-details {
+    background-color: #253344;
+    border-color: #52657a;
+}
+
+body.dark-mode .project-details h4 {
+    color: #a9cfff;
+}
+
+body.dark-mode .project-details p,
+body.dark-mode .project-details li {
+    color: #e5eaf0;
+}
+
+body.dark-mode .details-toggle:focus-visible {
+    outline-color: #a9cfff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .details-toggle {
+        transition: none;
+    }
+}

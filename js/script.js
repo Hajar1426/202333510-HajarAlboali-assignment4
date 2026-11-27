@@ -177,3 +177,34 @@ themeToggle.addEventListener("click", function () {
     }
 });
 
+
+/* ---------- Interactive Project Details ---------- */
+
+const detailsButtons = document.querySelectorAll(".details-toggle");
+
+detailsButtons.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+        // Find the details section associated with this button
+        const detailsId = button.getAttribute("aria-controls");
+        const details = document.getElementById(detailsId);
+
+        // Check whether the details are currently expanded
+        const isExpanded =
+            button.getAttribute("aria-expanded") === "true";
+
+        // Update the visibility and accessibility state
+        details.hidden = isExpanded;
+        button.setAttribute("aria-expanded", String(!isExpanded));
+
+        // Update the button text
+        if (isExpanded) {
+            button.textContent = "View Project Details";
+        } else {
+            button.textContent = "Hide Project Details";
+        }
+
+    });
+
+});
