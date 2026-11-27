@@ -690,3 +690,139 @@ body.dark-mode .profile-circle {
         transition: none;
     }
 }
+
+
+/* ---------- Technical Skills Section ---------- */
+
+#skills {
+    padding: 80px 30px;
+    background-color: #f4f7fa;
+    text-align: center;
+}
+
+#skills h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #65717e;
+    font-size: 1.05rem;
+    margin-bottom: 40px;
+}
+
+.skills-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 30px 20px;
+    border: 1px solid #d9e0e7;
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(35, 74, 117, 0.12);
+}
+
+.skill-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background-color: #e3ebf4;
+    color: #234a75;
+    border-radius: 16px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.skill-card h3 {
+    color: #234a75;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #65717e;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ---------- Skills Dark Mode ---------- */
+
+body.dark-mode #skills {
+    background-color: #1b2430;
+}
+
+body.dark-mode .skill-card {
+    background-color: #304154;
+    border-color: #52657a;
+}
+
+body.dark-mode .skill-symbol {
+    background-color: #405064;
+    color: #a9cfff;
+}
+
+body.dark-mode .skill-card h3 {
+    color: #a9cfff;
+}
+
+body.dark-mode .skill-card p,
+body.dark-mode .section-description {
+    color: #b9c6d6;
+}
+
+/* ---------- Responsive Skills ---------- */
+
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    #skills {
+        padding: 50px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-card {
+        transition: none;
+    }
+
+    .skill-card:hover {
+        transform: none;
+    }
+}
+.skill-symbol svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.skill-symbol svg path,
+.skill-symbol svg circle,
+.skill-symbol svg ellipse {
+    fill: none;
+    stroke: currentColor;
+}
