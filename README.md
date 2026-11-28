@@ -1,190 +1,296 @@
-# Hajar Alboali — Advanced Personal Portfolio
+# Hajar Alboali — Personal Portfolio
 
-## SWE 363 — Assignment 3: Advanced Functionality
+### SWE 363 | Assignment 4 — Personal Web Application
 
-## Project Description
+**Learn. Build. Improve.**
 
-This project is an advanced, responsive personal portfolio website developed for SWE 363 Assignment 3.
+## Project Overview
 
-It builds upon Assignments 1 and 2 by introducing external API integration, advanced JavaScript logic, persistent state management, and performance optimization.
+This project is my final personal portfolio web application developed for SWE 363. It brings together the knowledge and functionality developed throughout Assignments 1, 2, 3, and 4.
 
-The website introduces me as a Software Engineering student, showcases my university projects, and dynamically displays my public GitHub repositories.
+The portfolio showcases my academic background, technical skills, university projects, and GitHub repositories through a professional, responsive, and interactive interface.
+
+The application is built using HTML, CSS, and JavaScript without additional frameworks.
+
+## Live Website
+
+**[Visit My Portfolio](https://hajar1426.github.io/202333510-HajarAlboali-assignment4/)**
+
+The application is publicly deployed using GitHub Pages. No installation is required to access the live website.
 
 ## Features
 
-### 1. About Me
+### Professional Hero Section
 
-A personal introduction describing my academic background and interests.
+- Personal introduction and academic background.
+- Custom HA initials graphic.
+- Quick navigation buttons.
+- Responsive layout for desktop and mobile devices.
 
-### 2. Projects
+### Technical Skills
 
-The portfolio presents two university projects:
+A dedicated section showcasing six technologies:
 
-- **Database Management System:** A relational database developed using SQL and integrated with Java.
-- **Interactive Star Game:** A Java game where players match a ball with the corresponding color of a multicolored star.
-
-Each project includes an image, title, and description.
-
-### 3. Project Search and Sorting
-
-Visitors can search for projects using keywords and sort the results by:
-
-- Default Order
-- Name (A–Z)
-- Name (Z–A)
-
-Search and sorting work together. If no projects match the search, a helpful message is displayed.
-
-### 4. GitHub API Integration
-
-The website retrieves public repositories from my GitHub account using the GitHub REST API.
-
-Each repository card displays its name, description, and a link to GitHub.
-
-The application also provides loading, empty-state, and error messages.
-
-### 5. Light/Dark Mode
-
-Visitors can switch between light and dark themes.
-
-The selected preference is saved using JavaScript `localStorage`, so the theme remains active after refreshing or reopening the website in the same browser.
-
-### 6. Contact Form
-
-The contact form includes Name, Email, and Message fields.
-
-HTML validation checks required fields and email format. JavaScript displays a confirmation message after a valid submission.
-
-**Note:** This is a front-end demonstration. No messages are sent or stored because the website does not use a backend.
-
-### 7. Responsive Design and Animations
-
-The website supports desktop, tablet, and mobile layouts using CSS Flexbox, Grid, and media queries.
-
-Project cards include smooth hover effects, and the website supports reduced-motion preferences.
-
-## Technologies Used
-
+- Java
+- SQL
 - HTML5
 - CSS3
 - JavaScript
-- GitHub REST API
-- Web Storage API (`localStorage`)
 - Git and GitHub
-- IntelliJ IDEA
-- Google Chrome Lighthouse
+
+Each skill card includes a lightweight SVG icon and a description.
+
+### Interactive Project Showcase
+
+The portfolio presents two academic projects:
+
+- **Database Management System:** A relational database developed using SQL and integrated with Java.
+- **Interactive Star Game:** An interactive color-matching game developed in Java.
+
+Project features include:
+
+- Technology tags.
+- Live keyword searching.
+- Alphabetical sorting.
+- Combined filtering and sorting.
+- Expandable project details.
+- Helpful feedback when no projects match a search.
+
+### Dynamic GitHub Integration
+
+The application integrates two GitHub REST API endpoints to retrieve:
+
+- Public repository names and descriptions.
+- Repository links.
+- Public repository count.
+- Follower count.
+- Following count.
+
+Loading messages and error handling provide feedback when external requests are unsuccessful.
+
+### Persistent Light/Dark Mode
+
+Visitors can switch between light and dark themes.
+
+The selected preference is saved using localStorage and restored when the website is refreshed or reopened in the same browser.
+
+### Contact Form
+
+The contact form includes required-field validation, email-format validation, and inline confirmation.
+
+**Note:** The form is a front-end demonstration and does not send or store actual messages.
+
+### Additional Features
+
+- Floating Back-to-top button.
+- Smooth scrolling.
+- Project card hover effects.
+- Reduced-motion support.
+- Custom HA favicon.
+- Responsive navigation and layouts.
+- Optimized image dimensions and lazy loading.
+
+## Project Evolution
+
+| Assignment | Main Contributions |
+|---|---|
+| Assignment 1 | Basic portfolio structure, styling, and responsive design |
+| Assignment 2 | Project searching, improved contact form feedback, and animations |
+| Assignment 3 | GitHub API integration, combined filtering and sorting, persistent theme management, and performance optimization |
+| Assignment 4 | Professional redesign, technical skills, expandable project details, dynamic GitHub statistics, improved navigation, and public deployment |
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic website structure |
+| CSS3 | Styling, responsive layouts, and animations |
+| JavaScript | Application logic and interactivity |
+| GitHub REST API | Dynamic external data |
+| localStorage | Persistent theme management |
+| SVG | Skill icons and favicon |
+| Git and GitHub | Version control |
+| GitHub Pages | Public deployment |
+| IntelliJ IDEA | Development environment |
+| Chrome Lighthouse | Performance and quality testing |
 
 ## Project Structure
 
 ```text
-202333510-HajarAlboali-assignment3/
-├── index.html
+202333510-HajarAlboali-assignment4/
+├── assets/
+│   └── images/
+│       ├── backend-java.png
+│       ├── images.png
+│       └── favicon.svg
 ├── css/
 │   └── styles.css
 ├── js/
 │   └── script.js
-├── assets/
-│   └── images/
 ├── docs/
 │   ├── ai-usage-report.md
 │   └── technical-documentation.md
-├── README.md
-└── .gitignore
+├── presentation/
+│   ├── slides.pdf
+│   └── demo-video.mp4
+├── .gitignore
+├── index.html
+└── README.md
 ```
 
-## How to Run Locally
+## Getting Started
 
-No additional packages or frameworks are required.
+### Prerequisites
+
+- A modern web browser such as Safari or Google Chrome.
+- Git for cloning the repository.
+- A code editor such as IntelliJ IDEA or Visual Studio Code.
+- Internet connectivity for GitHub API functionality.
+
+No additional dependencies or package installation are required.
+
+### Local Installation
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Hajar1426/202333510-HajarAlboali-assignment3.git
+   git clone https://github.com/Hajar1426/202333510-HajarAlboali-assignment4.git
    ```
 
-2. Open the downloaded folder in IntelliJ IDEA or another code editor.
+2. Navigate to the project directory:
 
-3. Open `index.html` using a local development server, such as IntelliJ's built-in web server.
+   ```bash
+   cd 202333510-HajarAlboali-assignment4
+   ```
 
-4. View the website in Safari, Google Chrome, or another modern browser.
+3. Open the folder in your preferred code editor.
 
-**Note:** The GitHub repository section requires an internet connection to retrieve API data.
+4. Open index.html using a local development server, such as IntelliJ IDEA's built-in web server.
 
-## How to Test the Features
+Alternatively, if Python 3 is installed, start a local server:
 
-### GitHub API
+```bash
+python3 -m http.server 8000
+```
 
-1. Open the portfolio and scroll to My GitHub Repositories.
-2. Confirm that public repositories appear.
-3. Click a repository link to verify it opens correctly.
-4. Disable the network temporarily to test the API error message.
+Then visit:
 
-### Project Search and Sorting
+`http://localhost:8000`
 
-1. Search for `SQL` to display the database project.
-2. Search for `Star` to display the Java game.
-3. Search for `Python` to display the no-results message.
-4. Select Name (Z–A) to reverse the alphabetical order.
-5. Clear the search and select Default Order to restore the original layout.
+## Quick User Guide
 
-### Light/Dark Mode
+| Action | Instructions |
+|---|---|
+| Navigate the website | Select a section from the navigation bar |
+| View technical skills | Select Skills |
+| Search projects | Enter a keyword such as SQL, Java, or Star |
+| Sort projects | Select an option from the sorting dropdown |
+| View project details | Select View Project Details |
+| Collapse project details | Select Hide Project Details |
+| Explore GitHub repositories | Navigate to GitHub and select a repository link |
+| Change appearance | Select Dark Mode or Light Mode |
+| Test the contact form | Enter valid information and select Send Message |
+| Return to the top | Select the floating arrow button |
 
-1. Click Dark Mode to change the website appearance.
-2. Refresh the page and verify the dark theme remains active.
-3. Click Light Mode to restore the original appearance.
+A more detailed user guide is available in the technical documentation.
 
-### Contact Form
+## Performance and Testing
 
-1. Submit the form with empty fields to check validation.
-2. Enter an invalid email to test email format validation.
-3. Submit valid information and verify the confirmation message appears.
+The publicly deployed website was evaluated using Google Chrome Lighthouse.
 
-## Performance Optimization
+### Final Mobile Lighthouse Results
 
-The website uses lightweight HTML, CSS, and JavaScript without additional frameworks.
+| Category | Score |
+|---|---:|
+| Performance | 100/100 |
+| Accessibility | 100/100 |
+| Best Practices | 100/100 |
+| SEO | 100/100 |
 
-Project images use lazy loading, and their file sizes were checked to avoid unnecessarily large resources.
+Additional test runs achieved performance scores of 97 and 99, with perfect scores in the other categories.
 
-A meta description was added to improve search engine optimization.
+### Optimization Techniques
 
-### Lighthouse Results
+- Lazy loading for project images.
+- Reduced Java image dimensions.
+- Lightweight inline SVG icons.
+- Reusable JavaScript logic.
+- No unnecessary external frameworks.
+- Passive scroll event handling.
+- SEO meta description.
 
-The website was tested locally using Google Chrome Lighthouse.
+### Functional Testing
 
-| Category | Mobile | Desktop |
-|---|---:|---:|
-| Performance | 100 | 100 |
-| Accessibility | 100 | 100 |
-| Best Practices | 100 | 100 |
-| SEO | 100 | 100 |
+The application was tested in Safari and Google Chrome across different screen widths.
 
-Results may vary depending on the testing environment and network conditions.
+Navigation, project filtering and sorting, expandable details, GitHub integration, theme persistence, contact form validation, and the Back-to-top button were verified.
 
-## Browser Compatibility
+Lighthouse scores may vary depending on network conditions and the testing environment.
 
-The website was tested in:
+## Deployment
 
-- Safari
-- Google Chrome
+The application is hosted using GitHub Pages.
 
-Responsive behavior was also tested at different screen widths representing desktop, tablet, and mobile devices.
+- Publishing branch: main
+- Publishing directory: / (root)
+- Protocol: HTTPS
+
+Updates pushed to the publishing branch are automatically redeployed.
+
+## Documentation
+
+- [Technical Documentation and User Guide](docs/technical-documentation.md)
+- [AI Usage Report](docs/ai-usage-report.md)
+
+## Presentation
+
+The final presentation demonstrates the application, technical architecture, innovative features, development challenges, AI integration, and future improvements.
+
+Presentation materials are organized in the presentation directory.
 
 ## AI Integration
 
-ChatGPT (GPT-6) was used to assist with code suggestions, explanations, debugging, performance improvements, and documentation.
+ChatGPT (GPT-6.2) was used to assist with:
 
-AI-assisted changes were reviewed and tested before being incorporated into the project.
+- Professional design suggestions.
+- HTML, CSS, and JavaScript implementation.
+- Debugging and problem-solving.
+- API integration.
+- Performance optimization.
+- Technical explanations.
+- Documentation and presentation preparation.
 
-Detailed AI documentation is available in the [AI Usage Report](docs/ai-usage-report.md).
+AI-generated suggestions were reviewed, adapted, and tested before being incorporated into the application.
 
-## Technical Documentation
+Complete AI usage details and the mandatory declaration are provided in the AI Usage Report. Conversation logs and original AI-generated artifacts are prepared separately for academic submission.
 
-Implementation details are available in the [Technical Documentation](docs/technical-documentation.md).
+## Known Limitations
+
+- The contact form does not deliver actual messages.
+- GitHub API functionality depends on internet connectivity and API rate limits.
+- Theme preferences are stored locally within the browser.
+- GitHub Pages supports static hosting without backend processing.
+
+## Future Improvements
+
+- Functional contact form with backend integration.
+- Additional academic and personal projects.
+- Downloadable résumé.
+- Project screenshots and live demonstrations.
+- Improved API caching and retry mechanisms.
 
 ## Author
 
 **Hajar Alboali**
 
+Student ID: 202333510
+
 Software Engineering Student
 
-SWE 363 — Assignment 3
+King Fahd University of Petroleum and Minerals (KFUPM)
+
+SWE 363 — Assignment 4
+
+---
+
+Learn. Build. Improve.
