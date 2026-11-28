@@ -1,3 +1,10 @@
 .idea/
 *.iml
 .DS_Store
+
+# Exclude AI evidence
+assignment3_Conversation.pdf
+index.html.txt
+*-ai-evidence.zip
+conversations/
+artifacts/
