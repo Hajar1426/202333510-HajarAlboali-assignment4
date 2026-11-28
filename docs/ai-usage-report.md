@@ -1,119 +1,148 @@
-# AI Usage Report — Assignment 3
+# AI Usage Report — Assignment 4
 
 ## 1. Introduction
 
-This report documents my use of artificial intelligence during SWE 363 Assignment 3 — Advanced Functionality.
+This report documents my use of artificial intelligence throughout SWE 363 Assignment 4, the final stage of my personal portfolio web application.
 
-The assignment builds upon my previous portfolio website by adding GitHub API integration, combined project filtering and sorting, persistent theme management, and performance improvements.
-
-ChatGPT was used to assist with code generation, explanations, debugging, testing guidance, and documentation.
+AI tools assisted with professional design improvements, implementation of innovative features, debugging, performance optimization, documentation, code review, and presentation preparation.
 
 ## 2. AI Tools Used and Use Cases
 
-**AI Tool:** ChatGPT  
-**Model:** GPT-6
+### ChatGPT (GPT-6.2)
 
-I used ChatGPT for the following tasks:
+ChatGPT was used as a development assistant for:
 
-- Understanding the Assignment 3 requirements and organizing the development process.
-- Creating and connecting the Assignment 3 GitHub repository.
-- Implementing the GitHub REST API using JavaScript `fetch()` and `async/await`.
-- Adding loading, empty-state, and error messages for API requests.
-- Combining project searching and sorting using JavaScript.
-- Implementing persistent light/dark mode using `localStorage`.
-- Adding responsive dark-mode styling.
-- Improving performance using lazy-loaded images.
-- Adding an SEO meta description.
-- Understanding and interpreting Google Chrome Lighthouse results.
-- Fixing the appearance of the SQL project image in dark mode.
-- Preparing technical documentation and README content.
+- Understanding and organizing Assignment 4 requirements.
+- Creating and configuring the Assignment 4 repository.
+- Redesigning the Hero section.
+- Implementing responsive layouts.
+- Creating the Technical Skills section and SVG icons.
+- Adding technology tags and expandable project details.
+- Integrating dynamic GitHub profile statistics.
+- Implementing the Back-to-top button.
+- Configuring GitHub Pages deployment.
+- Troubleshooting SVG icon rendering.
+- Identifying and resolving the missing favicon error.
+- Optimizing project image dimensions.
+- Interpreting Lighthouse results.
+- Preparing the README and technical documentation.
+- Reviewing the presentation content and script.
+- Preparing live demonstration guidance.
+- Organizing AI evidence and drafting this report.
+
+### Claude
+
+Claude was used for:
+
+- Reviewing the completed source code and documentation.
+- Planning the final presentation.
+- Generating presentation slides.
+- Preparing the presentation script and technical explanations.
 
 ## 3. Benefits and Challenges
 
 ### Benefits
 
-ChatGPT helped me divide a long assignment into smaller, manageable steps and understand the implementation of advanced JavaScript features.
+AI helped me divide the assignment into manageable development stages and understand the implementation of new features.
 
-The GitHub API integration was especially useful because it introduced me to asynchronous programming and retrieving data from an external service.
+ChatGPT provided code suggestions and technical explanations that helped me implement interactive functionality while maintaining the existing website features.
 
-I also learned how to combine project filtering and sorting so that multiple user inputs affect the displayed content.
+AI assistance also helped improve the professional appearance of the portfolio, identify performance issues, and prepare comprehensive documentation.
 
-ChatGPT helped me implement state management using `localStorage`, allowing the website to remember the visitor's selected theme.
+Claude helped review the completed application and organize the final presentation into a clear explanation of the project, its architecture, features, challenges, and achievements.
 
 ### Challenges
 
-One challenge was connecting and pushing my Assignment 3 project to GitHub. I needed to troubleshoot the Git setup and verify that the correct repository was connected.
+Some AI-generated suggestions required adjustments before they worked correctly.
 
-Another challenge was the appearance of the SQL project image in dark mode because its background did not blend with the darker project card.
+An initial SVG skill icon appeared as a solid black shape instead of an outlined icon. The issue was resolved by correcting the SVG fill and stroke properties.
 
-I also needed to test the suggested code carefully to make sure the new features did not break functionality from previous assignments.
+The initial mobile Hero layout placed the profile graphic below the introduction. I preferred placing it above the introduction and adjusted the responsive CSS accordingly.
 
-These challenges demonstrated the importance of reviewing and testing AI-generated suggestions.
+Equal-height project cards were suggested, but I decided to retain independent card heights because expanding one project would otherwise stretch the neighboring card unnecessarily.
+
+During live website testing, Lighthouse identified a missing favicon that caused a 404 error. A custom SVG favicon resolved the issue, improving the Best Practices score from 96 to 100.
+
+Lighthouse also identified an unnecessarily large Java project image. I resized it from 4000 × 2500 pixels to 800 × 500 pixels.
+
+These challenges demonstrated that AI-generated suggestions require review, testing, and adaptation.
 
 ## 4. Learning Outcomes
 
-During Assignment 3, I learned how to:
+Through this assignment, I learned how to:
 
-- Fetch data from an external REST API.
-- Use `async/await` for asynchronous JavaScript operations.
-- Handle API responses and errors using `try...catch`.
-- Dynamically create HTML elements using JavaScript.
-- Combine filtering and sorting using array methods.
-- Use conditional logic to control application behavior.
-- Save and retrieve user preferences using `localStorage`.
-- Implement light/dark mode using CSS classes.
-- Optimize image loading using `loading="lazy"`.
-- Improve SEO using a meta description.
-- Evaluate website quality using Google Chrome Lighthouse.
+- Create professional and responsive website layouts.
+- Use CSS Grid, Flexbox, and media queries effectively.
+- Embed and style SVG icons.
+- Implement reusable JavaScript event handlers.
+- Manage expandable content using DOM manipulation and ARIA attributes.
+- Retrieve public profile statistics from an external REST API.
+- Handle asynchronous API requests and failures.
+- Implement scroll-based interactions.
+- Respect reduced-motion preferences.
+- Deploy a static website using GitHub Pages.
+- Identify and resolve browser resource errors.
+- Optimize image dimensions.
+- Evaluate website quality using Lighthouse.
+- Prepare technical documentation and a structured software demonstration.
 
 ## 5. Responsible AI Use and Modifications
 
-I reviewed AI-generated suggestions before incorporating them into my portfolio and tested the features after implementation.
+I used AI as an assistant rather than accepting its suggestions without verification.
 
-For the GitHub API, I verified that my public repositories appeared correctly and that the repository links worked.
+I reviewed the generated code, integrated it into my existing portfolio, and tested the functionality before committing changes.
 
-For project filtering and sorting, I tested different search keywords, alphabetical sorting options, and combinations of both features.
+I made design decisions based on the actual appearance and behavior of the website, including changing the mobile Hero layout and retaining independent project card heights.
 
-I tested the light/dark mode toggle and verified that the selected preference remained active after refreshing the website.
+The website was tested in Safari and Google Chrome across different screen widths.
 
-I also identified and fixed a visual issue involving the SQL image in dark mode.
+I verified the functionality of project searching and sorting, expandable project details, GitHub integration, theme persistence, contact form validation, and the Back-to-top button.
 
-For performance optimization, I checked the image file sizes, added lazy loading, and used Lighthouse to evaluate the website.
+The deployed website achieved 100/100 in all four categories during the final mobile Lighthouse test. Other test runs produced performance scores of 97 and 99.
 
-AI was used as a development assistant, while I reviewed, integrated, tested, and adjusted the suggestions.
+AI-assisted implementation was credited in relevant Git commit messages.
+
+I also reviewed the AI-generated presentation and prepared and recorded the demonstration of my application.
 
 ## 6. AI Usage Log
 
-The following entries document the AI assistance used during Assignment 3. C01 represents the complete conversation evidence, while A01–A07 represent the original AI-generated artifacts.
+The following table identifies the AI conversations and generated artifacts used during Assignment 4.
 
 | ID | Tool (Model) | Date | Purpose | Files Affected | What I Changed and How I Verified It |
 |---|---|---|---|---|---|
-| C01 | ChatGPT (GPT-6) | 2026-11-20 | Step-by-step guidance for Assignment 3, including setup, implementation, debugging, testing, and documentation | Multiple files | Followed the development steps and tested the completed features in Safari and Chrome. |
-| A01 | ChatGPT (GPT-6) | 2026-11-20 | Generate GitHub API integration | index.html, js/script.js, css/styles.css | Integrated the code and verified that four public repositories appeared. |
-| A02 | ChatGPT (GPT-6) | 2026-11-20 | Generate combined project filtering and sorting | index.html, js/script.js, css/styles.css | Tested searching, sorting, combined operations, and empty results. |
-| A03 | ChatGPT (GPT-6) | 2026-11-20 | Generate persistent light/dark mode | index.html, js/script.js, css/styles.css | Tested theme switching and persistence after refreshing. |
-| A04 | ChatGPT (GPT-6) | 2026-11-20 | Suggest performance and SEO improvements | index.html | Added lazy loading and a meta description, then verified Lighthouse results. |
-| A05 | ChatGPT (GPT-6) | 2026-11-20 | Generate technical documentation | docs/technical-documentation.md | Reviewed and committed the documentation. |
-| A06 | ChatGPT (GPT-6) | 2026-11-20 | Generate Assignment 3 README | README.md | Reviewed and committed the README. |
-| A07 | ChatGPT (GPT-6) | 2026-11-20 | Generate AI usage report | docs/ai-usage-report.md | Reviewed the report and matched the entries to the prepared evidence artifacts. |
+| C01 | ChatGPT (GPT-6.2) | 2026-11-27–28 | Development, debugging, deployment, documentation and presentation guidance | Multiple files | Integrated suggestions and tested the application throughout development. |
+| C02 | Claude | Verify actual date | Code review and presentation preparation | Source code, documentation and presentation | Reviewed the feedback and prepared the final presentation. |
+| A01 | ChatGPT (GPT-6.2) | 2026-11-27–28 | Hero redesign | index.html, css/styles.css | Adjusted the mobile layout to display the HA graphic first and tested responsiveness. |
+| A02 | ChatGPT (GPT-6.2) | 2026-11-28 | Technical Skills section and SVG icons | index.html, css/styles.css | Replaced repetitive text symbols with icons and corrected SVG rendering. |
+| A03 | ChatGPT (GPT-6.2) | 2026-11-28 | Technology tags and expandable project details | index.html, css/styles.css, js/script.js | Retained independent card heights and tested expand/collapse behavior. |
+| A04 | ChatGPT (GPT-6.2) | 2026-11-28 | Dynamic GitHub statistics | index.html, css/styles.css, js/script.js | Integrated the profile API and verified the displayed statistics. |
+| A05 | ChatGPT (GPT-6.2) | 2026-11-28 | Back-to-top functionality | index.html, css/styles.css, js/script.js | Tested button visibility and scrolling behavior. |
+| A06 | ChatGPT (GPT-6.2) | 2026-11-28 | Favicon and performance optimization | index.html, assets/images/ | Added a custom favicon, resized the Java image and evaluated Lighthouse results. |
+| A07 | ChatGPT (GPT-6.2) | 2026-11-28 | Technical documentation and user guide | docs/technical-documentation.md | Reviewed the implementation details and committed the documentation. |
+| A08 | ChatGPT (GPT-6.2) | 2026-11-28 | Final README | README.md | Reviewed project features, setup instructions and deployment information. |
+| A09 | Claude | Verify actual date | Code and documentation review | Source code and documentation | Reviewed the feedback against the completed application. |
+| A10 | Claude | Verify actual date | Presentation slides | presentation/slides.pdf | Reviewed the presentation content and exported the slides as PDF. |
+| A11 | Claude and ChatGPT (GPT-6.2) | Verify actual dates | Presentation script and live demonstration guidance | presentation/demo-video.mp4 | Used the script and demonstration guidance to record the presentation. |
+| A12 | ChatGPT (GPT-6.2) | 2026-11-28 | AI usage report | docs/ai-usage-report.md | Reviewed the report and matched its entries to the AI evidence. |
 
 ## 7. AI Usage Declaration
 
 **Student Name:** Hajar Alboali  
 **Student ID:** 202333510  
-**Date:** 2026-11-20
+**Date:** 2026-11-28
 
 I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
 
 ## 8. AI Evidence
 
-The AI evidence is organized for separate submission through Blackboard as:
+The AI evidence is submitted separately through Blackboard as:
 
-`202333510-HajarAlboali-assignment3-ai-evidence.zip`
+`202333510-HajarAlboali-assignment4-ai-evidence.zip`
 
-The evidence includes:
+The evidence contains:
 
-- `conversations/` — note that i couldn't include the whole conversation because it is old, thought it is unedited AI conversations.
-- `artifacts/` — original AI-generated code suggestions and documentation drafts before modifications.
+- conversations/ — Complete, unedited AI conversations.
+- artifacts/ — Original AI-generated code, documentation, review feedback, presentation slides and scripts before modifications.
+- testing/ — Additional Lighthouse testing evidence.
 
-The evidence ZIP and conversation logs will not be committed to the public GitHub repository.
+The AI evidence ZIP and conversation logs are excluded from the current repository contents.
