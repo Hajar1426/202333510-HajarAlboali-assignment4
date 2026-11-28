@@ -120,9 +120,9 @@ The following table identifies the AI conversations and generated artifacts used
 | A06 | ChatGPT (GPT-6.2) | 2026-11-28 | Favicon and performance optimization | index.html, assets/images/ | Added a custom favicon, resized the Java image and evaluated Lighthouse results. |
 | A07 | ChatGPT (GPT-6.2) | 2026-11-28 | Technical documentation and user guide | docs/technical-documentation.md | Reviewed the implementation details and committed the documentation. |
 | A08 | ChatGPT (GPT-6.2) | 2026-11-28 | Final README | README.md | Reviewed project features, setup instructions and deployment information. |
-| A09 | Claude | Verify actual date | Code and documentation review | Source code and documentation | Reviewed the feedback against the completed application. |
-| A10 | Claude | Verify actual date | Presentation slides | presentation/slides.pdf | Reviewed the presentation content and exported the slides as PDF. |
-| A11 | Claude and ChatGPT (GPT-6.2) | Verify actual dates | Presentation script and live demonstration guidance | presentation/demo-video.mp4 | Used the script and demonstration guidance to record the presentation. |
+| A09 | Claude | 2026-11-28 | Code and documentation review | Source code and documentation | Reviewed the feedback against the completed application. |
+| A10 | Claude | 2026-11-28 | Presentation slides | presentation/slides.pdf | Reviewed the presentation content and exported the slides as PDF. |
+| A11 | Claude and ChatGPT (GPT-6.2) | 2026-11-28 | Presentation script and live demonstration guidance | presentation/demo-video.mp4 | Used the script and demonstration guidance to record the presentation. |
 | A12 | ChatGPT (GPT-6.2) | 2026-11-28 | AI usage report | docs/ai-usage-report.md | Reviewed the report and matched its entries to the AI evidence. |
 
 ## 7. AI Usage Declaration
