@@ -208,3 +208,75 @@ detailsButtons.forEach(function (button) {
     });
 
 });
+
+/* ---------- Dynamic GitHub Profile Statistics ---------- */
+
+const githubStatsStatus = document.getElementById("github-stats-status");
+
+async function loadGitHubStats() {
+    try {
+        // Fetch public GitHub profile information
+        const response = await fetch(
+            `https://api.github.com/users/${githubUsername}`
+        );
+
+        // Check whether the request succeeded
+        if (!response.ok) {
+            throw new Error("Failed to fetch GitHub statistics");
+        }
+
+        const profile = await response.json();
+
+        // Display the actual profile statistics
+        document.getElementById("github-repo-count").textContent =
+            profile.public_repos;
+
+        document.getElementById("github-followers").textContent =
+            profile.followers;
+
+        document.getElementById("github-following").textContent =
+            profile.following;
+
+        // Remove the loading message
+        githubStatsStatus.textContent = "";
+
+    } catch (error) {
+        // Display a friendly error message
+        githubStatsStatus.textContent =
+            "Unable to load GitHub statistics. Please try again later.";
+
+        console.error("GitHub statistics error:", error);
+    }
+}
+
+// Load statistics when the website opens
+loadGitHubStats();
+
+
+/* ---------- Back-to-top Functionality ---------- */
+
+const backToTop = document.getElementById("back-to-top");
+
+// Show the button after scrolling down
+function updateBackToTop() {
+    backToTop.hidden = window.scrollY <= 300;
+}
+
+window.addEventListener("scroll", updateBackToTop, {
+    passive: true
+});
+
+// Return to the top when clicked
+backToTop.addEventListener("click", function () {
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    window.scrollTo({
+        top: 0,
+        behavior: reducedMotion ? "instant" : "smooth"
+    });
+});
+
+// Check the initial scroll position
+updateBackToTop();

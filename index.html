@@ -312,6 +312,32 @@
                 Explore my public projects directly from GitHub.
             </p>
 
+
+            <!-- Dynamic GitHub Statistics -->
+            <div class="github-stats">
+
+                <article class="stat-card">
+                    <span id="github-repo-count" class="stat-number">—</span>
+                    <p>Public Repositories</p>
+                </article>
+
+                <article class="stat-card">
+                    <span id="github-followers" class="stat-number">—</span>
+                    <p>Followers</p>
+                </article>
+
+                <article class="stat-card">
+                    <span id="github-following" class="stat-number">—</span>
+                    <p>Following</p>
+                </article>
+
+            </div>
+
+            <p id="github-stats-status" role="status" aria-live="polite">
+                Loading GitHub statistics...
+            </p>
+
+
             <p id="github-status" role="status" aria-live="polite">
                 Loading repositories...
             </p>
@@ -369,6 +395,17 @@
         <p>&copy; 2026 Hajar Alboali</p>
     </footer>
 
+
+    <!-- Back-to-top button -->
+    <button type="button" id="back-to-top"
+            aria-label="Back to top"
+            title="Back to top" hidden>
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+
+    </button>
 
     <script src="js/script.js"></script>
 

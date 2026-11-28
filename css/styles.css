@@ -941,3 +941,155 @@ body.dark-mode .details-toggle:focus-visible {
         transition: none;
     }
 }
+
+/* ---------- GitHub Statistics ---------- */
+
+.github-stats {
+    max-width: 1000px;
+    margin: 35px auto 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.stat-card {
+    background-color: white;
+    border: 1px solid #d9e0e7;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(35, 74, 117, 0.12);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #234a75;
+}
+
+.stat-card p {
+    margin: 10px 0 0;
+    color: #65717e;
+    font-weight: 500;
+}
+
+#github-stats-status {
+    color: #65717e;
+    font-size: 0.95rem;
+}
+
+/* ---------- GitHub Statistics Dark Mode ---------- */
+
+body.dark-mode .stat-card {
+    background-color: #304154;
+    border-color: #52657a;
+}
+
+body.dark-mode .stat-number {
+    color: #a9cfff;
+}
+
+body.dark-mode .stat-card p,
+body.dark-mode #github-stats-status {
+    color: #b9c6d6;
+}
+
+/* ---------- Responsive GitHub Statistics ---------- */
+
+@media (max-width: 600px) {
+    .github-stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stat-card {
+        transition: none;
+    }
+
+    .stat-card:hover {
+        transform: none;
+    }
+}
+
+/* ---------- Back-to-top Button ---------- */
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #315f8c;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+#back-to-top[hidden] {
+    display: none;
+}
+
+#back-to-top svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#back-to-top:hover {
+    background-color: #234a75;
+    transform: translateY(-3px);
+}
+
+#back-to-top:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+body.dark-mode #back-to-top {
+    background-color: #a9cfff;
+    color: #1b2430;
+}
+
+@media (max-width: 600px) {
+    #back-to-top {
+        bottom: 15px;
+        right: 15px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #back-to-top {
+        transition: none;
+    }
+
+    #back-to-top:hover {
+        transform: none;
+    }
+}
